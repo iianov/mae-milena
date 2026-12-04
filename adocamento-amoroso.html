@@ -24,23 +24,40 @@ j=d.createElement(s),dl=l!="dataLayer"?"&l="+l:"";j.async=true;j.src=
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Adoçamento Amoroso – Mãe Milena</title>
+<title>Adoçamento Amoroso com Mãe Milena | Atendimento pelo WhatsApp</title>
 
-<meta name="description" content="Conheça o trabalho de adoçamento amoroso com Mãe Milena. Atendimento espiritual individual pelo WhatsApp, com orçamento antes da contratação.">
+<meta name="description" content="Adoçamento amoroso com Mãe Milena para quem deseja se reaproximar. Converse em sigilo pelo WhatsApp e saiba como funciona o trabalho espiritual.">
 
 <link rel="canonical" href="https://maemilenaamarracao.com.br/adocamento-amoroso">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://maemilenaamarracao.com.br/adocamento-amoroso">
-<meta property="og:title" content="Adoçamento Amoroso – Mãe Milena | Atendimento Espiritual">
+<meta property="og:title" content="Adoçamento Amoroso com Mãe Milena">
 <meta property="og:description" content="Conheça o trabalho de adoçamento amoroso realizado por Mãe Milena. Avaliação individual, atendimento sigiloso e acompanhamento.">
 <meta property="og:image" content="https://i.ibb.co/jkX6085p/Whats-App-Image-2026-05-31-at-15-55-57.jpg">
+<meta property="og:image:alt" content="Mãe Milena">
 <meta property="og:locale" content="pt_BR">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Adoçamento Amoroso – Mãe Milena">
+<meta name="twitter:title" content="Adoçamento Amoroso com Mãe Milena">
 <meta name="twitter:description" content="Adoçamento amoroso com atendimento individual, sigiloso e acompanhamento.">
 <meta name="twitter:image" content="https://i.ibb.co/jkX6085p/Whats-App-Image-2026-05-31-at-15-55-57.jpg">
+<meta name="twitter:image:alt" content="Mãe Milena">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Adoçamento Amoroso",
+  "serviceType": "Atendimento espiritual",
+  "url": "https://maemilenaamarracao.com.br/adocamento-amoroso",
+  "provider": {
+    "@type": "Person",
+    "name": "Mãe Milena",
+    "url": "https://maemilenaamarracao.com.br/sobre"
+  }
+}
+</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -107,12 +124,12 @@ nav{
 /* HERO */
 
 .hero-page{
-    min-height:calc(100svh - 65px);
+    min-height:min(560px, calc(100svh - 65px));
     display:flex;
     align-items:center;
     justify-content:center;
     text-align:center;
-    padding:42px 80px;
+    padding:clamp(38px,7vh,76px) 24px;
     position:relative;
     overflow:hidden;
 }
@@ -129,6 +146,7 @@ nav{
 .hero-page-inner{
     position:relative;
     z-index:1;
+    width:100%;
     max-width:880px;
 }
 
@@ -151,18 +169,22 @@ h1{
     margin-bottom:20px;
 }
 
-h1 em{
-    font-style:italic;
+h1 span{
+    display:block;
+    margin-top:.18em;
     color:var(--dc);
+    font-size:.72em;
+    font-style:italic;
+    text-wrap:balance;
 }
 
 .hero-copy{
-    max-width:760px;
-    margin:0 auto 22px;
+    max-width:42ch;
+    margin:0 auto 26px;
     font-size:clamp(16px,1.5vw,20px);
-    line-height:1.65;
-    color:#c8bfb0;
-    font-weight:300;
+    line-height:1.55;
+    color:var(--ce);
+    text-wrap:pretty;
 }
 
 .hero-trust{
@@ -171,7 +193,7 @@ h1 em{
     align-items:center;
     flex-wrap:wrap;
     gap:8px 16px;
-    margin:0 auto 28px;
+    margin:16px auto 0;
     color:var(--ce);
     font-size:13px;
     letter-spacing:.3px;
@@ -207,19 +229,15 @@ h1 em{
     transform:translateY(-1px);
 }
 
-.hero-note{
-    margin-top:14px;
-    font-size:12px;
-    line-height:1.6;
-    color:var(--muted);
+.hero-page .hero-cta{
+    width:min(100%, 330px);
+    min-height:52px;
+    border-radius:8px;
 }
 
-.scroll-hint{
-    margin-top:28px;
-    font-size:10px;
-    letter-spacing:3px;
-    text-transform:uppercase;
-    color:#504030;
+.inline-link{
+    color:var(--dc);
+    text-underline-offset:3px;
 }
 
 /* SEÇÕES */
@@ -625,8 +643,8 @@ footer{
     }
 
     .hero-page{
-        min-height:calc(100svh - 57px);
-        padding:28px 20px 24px;
+        min-height:0;
+        padding:clamp(38px,8svh,70px) 20px 38px;
     }
 
     .page-label{
@@ -648,7 +666,6 @@ footer{
 
     .hero-trust{
         display:block;
-        margin-bottom:20px;
         font-size:12px;
         line-height:1.75;
     }
@@ -667,15 +684,6 @@ footer{
         max-width:420px;
         padding:17px 18px;
         font-size:13px;
-    }
-
-    .hero-note{
-        margin-top:11px;
-        font-size:11px;
-    }
-
-    .scroll-hint{
-        display:none;
     }
 
     .section{
@@ -750,8 +758,8 @@ footer{
 @media(max-width:380px){
 
     .hero-page{
-        padding-top:20px;
-        padding-bottom:20px;
+        padding-top:32px;
+        padding-bottom:32px;
     }
 
     h1{
@@ -810,37 +818,25 @@ aria-label="Falar com Mãe Milena pelo WhatsApp">
 
 <div class="hero-page-inner">
 
-<span class="page-label">Trabalho espiritual para relacionamentos</span>
+<span class="page-label">Atendimento espiritual</span>
 
-<h1>
-Adoçamento Amoroso:<br>
-<em>atendimento espiritual para relacionamentos</em>
-</h1>
+<h1>Adoçamento Amoroso<span>Para quem ainda deseja se reaproximar</span></h1>
 
 <p class="hero-copy">
-Conheça o trabalho de adoçamento com Mãe Milena. Pelo WhatsApp, você pode
-apresentar sua situação e entender se o serviço é indicado para o seu caso.
-Se houver indicação, você recebe o orçamento antes de decidir pela contratação.
+O carinho esfriou ou a saudade ficou? Conte o que aconteceu em uma conversa reservada com Mãe Milena.
 </p>
+
+<a href="https://wa.me/5511971162445?text=Ol%C3%A1%2C%20M%C3%A3e%20Milena%21%20Vi%20sobre%20o%20trabalho%20de%20ado%C3%A7amento%20amoroso%20e%20gostaria%20de%20dar%20in%C3%ADcio%20ao%20meu%20atendimento."
+class="btn whatsapp-cta hero-cta"
+target="_blank"
+rel="noopener">
+Falar com Mãe Milena no WhatsApp
+</a>
 
 <div class="hero-trust">
 <span>25 anos de experiência</span>
-<span>Atendimento sigiloso</span>
-<span>Acompanhamento</span>
+<span>Atendimento individual e sigiloso</span>
 </div>
-
-<a href="https://wa.me/5511971162445?text=Ol%C3%A1%2C%20M%C3%A3e%20Milena%21%20Vi%20sobre%20o%20trabalho%20de%20ado%C3%A7amento%20amoroso%20e%20gostaria%20de%20dar%20in%C3%ADcio%20ao%20meu%20atendimento."
-class="btn whatsapp-cta"
-target="_blank"
-rel="noopener">
-Iniciar minha avaliação pelo WhatsApp
-</a>
-
-<p class="hero-note">
-Atendimento individual pelo WhatsApp · Segunda a sábado · 9h às 20h
-</p>
-
-<p class="scroll-hint">↓ Entenda como funciona</p>
 
 </div>
 
@@ -1024,7 +1020,7 @@ entender a situação e indicar a abordagem adequada ao caso apresentado.
 
 <span class="section-label">Atendimento e contratação</span>
 
-<h2>Como funciona o atendimento?</h2>
+<h2>Como funciona o trabalho de adoçamento?</h2>
 
 <p class="section-intro">
 O atendimento é feito diretamente pelo WhatsApp e começa pela compreensão
@@ -1125,7 +1121,7 @@ durante as etapas combinadas no atendimento.
 <p>
 Há 25 anos, Mãe Milena atua com trabalhos espirituais voltados a questões
 amorosas e relacionamentos. O atendimento é individual, realizado pelo WhatsApp
-e conduzido de forma sigilosa.
+e conduzido de forma sigilosa. <a class="inline-link" href="/sobre">Conheça Mãe Milena</a>.
 </p>
 
 <p>
