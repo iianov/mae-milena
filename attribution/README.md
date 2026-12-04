@@ -1,5 +1,7 @@
 # Referências de atendimento — 29/10/2026
 
+**04/12/2026 — coleta desativada nas páginas públicas de atendimento.** Elas não carregam mais o cliente de referências: os links do WhatsApp usam somente a mensagem original. O código e as páginas de diagnóstico foram preservados; o plano de instalação abaixo é histórico. O GTM das páginas de atendimento permanece ativo.
+
 Conta nova: 424-178-5866. Site no GitHub Pages; Worker e D1 na Cloudflare. Nenhuma campanha nova lançada e nenhuma importação para Google Ads ativada. Ações de contato qualificado e venda são secundárias. GTM e tags existentes preservados.
 
 ## Atualização sem caixa de autorização
