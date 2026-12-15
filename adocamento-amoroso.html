@@ -481,42 +481,22 @@ p{
     border-top:1px solid var(--line);
 }
 
-.faq details{
+.faq .faq-item{
     border-bottom:1px solid var(--line);
 }
 
-.faq summary{
-    list-style:none;
-    cursor:pointer;
-    padding:23px 38px 23px 0;
-    position:relative;
+.faq .faq-pergunta{
+    font-family:'Lato',sans-serif;
+    margin:0;
+    padding:22px 0 8px;
     color:var(--ce);
     font-size:16px;
     font-weight:700;
     line-height:1.5;
 }
 
-.faq summary::-webkit-details-marker{
-    display:none;
-}
-
-.faq summary::after{
-    content:'+';
-    position:absolute;
-    right:4px;
-    top:19px;
-    font-family:'Cormorant Garamond',serif;
-    color:var(--d);
-    font-size:28px;
-    font-weight:400;
-}
-
-.faq details[open] summary::after{
-    content:'−';
-}
-
 .faq-answer{
-    padding:0 38px 22px 0;
+    padding:0 0 22px;
 }
 
 .faq-answer p{
@@ -724,13 +704,13 @@ footer{
         padding:28px 20px;
     }
 
-    .faq summary{
-        padding:21px 35px 21px 0;
+    .faq .faq-pergunta{
+        padding:20px 0 8px;
         font-size:15px;
     }
 
     .faq-answer{
-        padding:0 20px 21px 0;
+        padding:0 0 20px;
     }
 
     .cta-section{
@@ -1215,9 +1195,9 @@ Iniciar meu atendimento pelo WhatsApp
 
 <div class="faq">
 
-<details>
+<div class="faq-item">
 
-<summary>Para que serve o adoçamento amoroso?</summary>
+<h3 class="faq-pergunta">Para que serve o adoçamento amoroso?</h3>
 
 <div class="faq-answer">
 <p>
@@ -1226,12 +1206,12 @@ mágoas, conflitos, frieza ou distanciamento em um relacionamento.
 </p>
 </div>
 
-</details>
+</div>
 
 
-<details>
+<div class="faq-item">
 
-<summary>O adoçamento pode ser procurado depois de uma separação?</summary>
+<h3 class="faq-pergunta">O adoçamento pode ser procurado depois de uma separação?</h3>
 
 <div class="faq-answer">
 <p>
@@ -1241,12 +1221,12 @@ prazo para uma reconciliação.
 </p>
 </div>
 
-</details>
+</div>
 
 
-<details>
+<div class="faq-item">
 
-<summary>Qual é a diferença entre adoçamento e amarração amorosa?</summary>
+<h3 class="faq-pergunta">Qual é a diferença entre adoçamento e amarração amorosa?</h3>
 
 <div class="faq-answer">
 <p>
@@ -1256,12 +1236,12 @@ Mãe Milena explica as abordagens na avaliação.
 </p>
 </div>
 
-</details>
+</div>
 
 
-<details>
+<div class="faq-item">
 
-<summary>Preciso saber qual trabalho contratar antes de entrar em contato?</summary>
+<h3 class="faq-pergunta">Preciso saber qual trabalho contratar antes de entrar em contato?</h3>
 
 <div class="faq-answer">
 <p>
@@ -1270,12 +1250,12 @@ Mãe Milena orienta sobre o trabalho considerado mais adequado para o caso.
 </p>
 </div>
 
-</details>
+</div>
 
 
-<details>
+<div class="faq-item">
 
-<summary>O trabalho de adoçamento amoroso é pago?</summary>
+<h3 class="faq-pergunta">O trabalho de adoçamento amoroso é pago?</h3>
 
 <div class="faq-answer">
 <p>
@@ -1285,12 +1265,12 @@ a situação e com a abordagem indicada.
 </p>
 </div>
 
-</details>
+</div>
 
 
-<details>
+<div class="faq-item">
 
-<summary>Como recebo o orçamento?</summary>
+<h3 class="faq-pergunta">Como recebo o orçamento?</h3>
 
 <div class="faq-answer">
 <p>
@@ -1299,12 +1279,12 @@ Mãe Milena conhece a situação e define qual trabalho é indicado para o caso.
 </p>
 </div>
 
-</details>
+</div>
 
 
-<details>
+<div class="faq-item">
 
-<summary>O atendimento é sigiloso?</summary>
+<h3 class="faq-pergunta">O atendimento é sigiloso?</h3>
 
 <div class="faq-answer">
 <p>
@@ -1313,12 +1293,12 @@ de forma reservada.
 </p>
 </div>
 
-</details>
+</div>
 
 
-<details>
+<div class="faq-item">
 
-<summary>Posso fazer o atendimento mesmo morando longe?</summary>
+<h3 class="faq-pergunta">Posso fazer o atendimento mesmo morando longe?</h3>
 
 <div class="faq-answer">
 <p>
@@ -1328,12 +1308,12 @@ em caso de contratação, sobre as etapas seguintes.
 </p>
 </div>
 
-</details>
+</div>
 
 
-<details>
+<div class="faq-item">
 
-<summary>Existe acompanhamento depois da contratação?</summary>
+<h3 class="faq-pergunta">Existe acompanhamento depois da contratação?</h3>
 
 <div class="faq-answer">
 <p>
@@ -1342,7 +1322,7 @@ na contratação.
 </p>
 </div>
 
-</details>
+</div>
 
 </div>
 
