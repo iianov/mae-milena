@@ -45,7 +45,7 @@ for (const page of pages) {
     let count = 0;
     for (const link of s.links) {
       const original = new URL(link.href);
-      if (original.origin === 'https://wa.me' && original.pathname === '/5511971162445') {
+      if (original.origin === 'https://wa.me' && original.pathname === '/5511930469536') {
         count++;
         const actual = new URL(link.getAttribute());
         assert.equal(actual.searchParams.get('text'), original.searchParams.get('text') + '\nCódigo de atendimento: ' + reference);
@@ -70,7 +70,7 @@ test('navigation from Home through all sitelinks and back reuses one GCLID and r
   for (const page of [...pages, 'index']) {
     const s = visit(page, {memory: first.memory, query: ''}); await flush();
     assert.equal(s.requests.length, 0);
-    const whatsapp = s.links.filter(link => link.href.startsWith('https://wa.me/5511971162445'));
+    const whatsapp = s.links.filter(link => link.href.startsWith('https://wa.me/5511930469536'));
     assert(whatsapp.length > 0);
     assert(whatsapp.every(link => new URL(link.getAttribute()).searchParams.get('text').endsWith('\nCódigo de atendimento: ' + reference)));
   }

@@ -23,7 +23,7 @@
   if (!gclid) return;
   const state = reusable ? saved : {source, gclid, request_id: crypto.randomUUID(), expires: Date.now() + 86400000};
   const links = [...document.querySelectorAll('a[href]')].filter(link => {
-    try { const url = new URL(link.href); return url.origin === 'https://wa.me' && url.pathname === '/5511971162445'; }
+    try { const url = new URL(link.href); return url.origin === 'https://wa.me' && url.pathname === '/5511930469536'; }
     catch { return false; }
   }).map(link => ({ link, original: link.getAttribute('href') }));
   const decorate = reference => links.forEach(({link, original}) => {
