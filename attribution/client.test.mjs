@@ -14,7 +14,7 @@ function setup({enabled = true, gclid = 'real_click_example', fail = false, dela
     nodes.push(node); return node;
   };
   const links = Array.from({length: 4}, () => {
-    const link = make(); link.href = 'https://wa.me/5511930469536?text=Ol%C3%A1';
+    const link = make(); link.href = 'https://wa.me/5511927383720?text=Ol%C3%A1';
     link.attributes.href = link.href; return link;
   });
   const footer = make();
@@ -47,7 +47,7 @@ test('automatically decorates all four links without a consent field or interfac
   assert.deepEqual(Object.keys(s.requests[0].data).sort(), ['gclid', 'request_id']);
   for (const link of s.links) {
     const url = new URL(link.getAttribute('href'));
-    assert.equal(url.origin, 'https://wa.me'); assert.equal(url.pathname, '/5511930469536');
+    assert.equal(url.origin, 'https://wa.me'); assert.equal(url.pathname, '/5511927383720');
     assert.equal(url.searchParams.get('text'), 'Olá\nCódigo de atendimento: ' + ref);
   }
 });

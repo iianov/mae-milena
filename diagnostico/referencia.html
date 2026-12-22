@@ -69,7 +69,7 @@
         }
         if (typeof data.reference !== 'string' || !/^MM-[A-F0-9]{24}$/.test(data.reference)) throw new Error('O serviço retornou uma referência inválida.');
         reference = data.reference;
-        const url = new URL('https://wa.me/5511930469536');
+        const url = new URL('https://wa.me/5511927383720');
         url.searchParams.set('text', 'TESTE TÉCNICO — não é um novo cliente.\nReferência: ' + reference);
         whatsapp.href = url.href;
         whatsapp.hidden = false;
