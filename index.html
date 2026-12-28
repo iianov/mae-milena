@@ -256,6 +256,18 @@ footer{padding:40px 24px 100px;}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}.wap,.ud{animation:none;}}
 
+
+/* CARROSSEL MILENA */
+.carrossel-milena{background:var(--p);padding:8px 0 56px;}
+.carrossel-milena .cm-inner{max-width:560px;margin:0 auto;padding:0 20px;}
+.carrossel-milena .cm-titulo{font-family:'Cormorant Garamond',serif;font-size:clamp(24px,4vw,34px);color:var(--dc);text-align:center;margin-bottom:20px;}
+.cm-viewport{position:relative;overflow:hidden;border-radius:18px;aspect-ratio:4/5;background:#111;box-shadow:0 18px 50px rgba(0,0,0,.45);}
+.cm-track{display:flex;height:100%;transition:transform .6s ease;}
+.cm-slide{min-width:100%;height:100%;}
+.cm-slide img{width:100%;height:100%;object-fit:cover;display:block;}
+.cm-dots{display:flex;gap:8px;justify-content:center;margin-top:16px;}
+.cm-dot{width:9px;height:9px;border-radius:50%;border:none;background:rgba(201,168,76,.35);cursor:pointer;padding:0;}
+.cm-dot.ativo{background:var(--dc);}
 </style>
 <link rel="stylesheet" href="/assets/whatsapp-cta.css">
 </head>
@@ -294,6 +306,58 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 <div class="hi"><img src="/assets/images/mae-milena-home.webp" alt="Mãe Milena – Especialista em Amarração Amorosa e Trabalhos Espirituais" width="800" height="1000" fetchpriority="high"></div>
 </section>
+
+
+<section class="carrossel-milena" aria-label="Fotos de Mãe Milena em trabalhos espirituais">
+<div class="cm-inner">
+<h2 class="cm-titulo">Mãe Milena em seus trabalhos</h2>
+<div class="cm-viewport" id="cm-viewport">
+<div class="cm-track" id="cm-track">
+<div class="cm-slide"><img src="/assets/images/carrossel/milena-1.webp" alt="Mãe Milena em trabalho espiritual" width="900" height="1125" loading="lazy"></div>
+<div class="cm-slide"><img src="/assets/images/carrossel/milena-2.webp" alt="Mãe Milena em trabalho espiritual" width="900" height="1125" loading="lazy"></div>
+<div class="cm-slide"><img src="/assets/images/carrossel/milena-3.webp" alt="Mãe Milena em trabalho espiritual" width="900" height="1125" loading="lazy"></div>
+<div class="cm-slide"><img src="/assets/images/carrossel/milena-4.webp" alt="Mãe Milena em trabalho espiritual" width="900" height="1125" loading="lazy"></div>
+<div class="cm-slide"><img src="/assets/images/carrossel/milena-5.webp" alt="Mãe Milena em trabalho espiritual" width="900" height="1125" loading="lazy"></div>
+<div class="cm-slide"><img src="/assets/images/carrossel/milena-6.webp" alt="Mãe Milena em trabalho espiritual" width="900" height="1125" loading="lazy"></div>
+<div class="cm-slide"><img src="/assets/images/carrossel/milena-7.webp" alt="Mãe Milena em trabalho espiritual" width="900" height="1125" loading="lazy"></div>
+<div class="cm-slide"><img src="/assets/images/carrossel/milena-8.webp" alt="Mãe Milena em trabalho espiritual" width="900" height="1125" loading="lazy"></div>
+<div class="cm-slide"><img src="/assets/images/carrossel/milena-9.webp" alt="Mãe Milena em trabalho espiritual" width="900" height="1125" loading="lazy"></div>
+</div>
+</div>
+<div class="cm-dots" id="cm-dots">
+<button class="cm-dot ativo" aria-label="Foto 1"></button>
+<button class="cm-dot" aria-label="Foto 2"></button>
+<button class="cm-dot" aria-label="Foto 3"></button>
+<button class="cm-dot" aria-label="Foto 4"></button>
+<button class="cm-dot" aria-label="Foto 5"></button>
+<button class="cm-dot" aria-label="Foto 6"></button>
+<button class="cm-dot" aria-label="Foto 7"></button>
+<button class="cm-dot" aria-label="Foto 8"></button>
+<button class="cm-dot" aria-label="Foto 9"></button>
+</div>
+</div>
+</section>
+<script>
+(function(){
+var track=document.getElementById('cm-track');
+var dots=document.querySelectorAll('#cm-dots .cm-dot');
+var total=9,atual=0,timer=null;
+function mostrar(i){
+  atual=(i+total)%total;
+  track.style.transform='translateX(-'+(atual*100)+'%)';
+  dots.forEach(function(d,j){d.classList.toggle('ativo',j===atual);});
+}
+function tocar(){parar();timer=setInterval(function(){mostrar(atual+1);},2000);}
+function parar(){if(timer)clearInterval(timer);}
+dots.forEach(function(d,j){d.addEventListener('click',function(){mostrar(j);tocar();});});
+var vp=document.getElementById('cm-viewport');
+vp.addEventListener('touchstart',parar,{passive:true});
+vp.addEventListener('touchend',tocar,{passive:true});
+vp.addEventListener('mouseenter',parar);
+vp.addEventListener('mouseleave',tocar);
+tocar();
+})();
+</script>
 
 <section class="processo" id="como-funciona" aria-labelledby="processo-titulo">
 <div class="processo-inner">
